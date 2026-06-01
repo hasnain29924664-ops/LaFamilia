@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Familia Cocina Boricua | Best Puerto Rican Restaurant in Bloomsburg, PA</title>
+  <meta name="description" content="La Familia Cocina Boricua — authentic Puerto Rican food made with love in Bloomsburg, PA. Enjoy empanadas, tostones, tres leches, and more. Order now or book a table!"/>
+  <meta name="keywords" content="Puerto Rican restaurant Bloomsburg PA, best restaurant Bloomsburg Pennsylvania, La Familia Cocina Boricua, authentic Puerto Rican food, empanadas Bloomsburg, tostones, tres leches, mofongo Pennsylvania"/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:title" content="La Familia Cocina Boricua | Authentic Puerto Rican Food in Bloomsburg, PA"/>
+  <meta property="og:description" content="Puerto Rican food made with love. Visit us at 55 E Main St, Bloomsburg, PA. Empanadas, tostones, natural juices, and more!"/>
+  <meta property="og:type" content="restaurant"/>
+  <link rel="canonical" href="https://lafamiliacocinaboricua.com/"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&family=Pacifico&display=swap" rel="stylesheet"/>
+
+  <!-- JSON-LD Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "La Familia Cocina Boricua",
+    "description": "Authentic Puerto Rican restaurant in Bloomsburg, PA. Puerto Rican food made with love.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "55 E Main St",
+      "addressLocality": "Bloomsburg",
+      "addressRegion": "PA",
+      "postalCode": "17815",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-570-520-7196",
+    "servesCuisine": "Puerto Rican",
+    "priceRange": "$",
+    "openingHours": ["Mo-Su 10:00-22:00"],
+    "url": "https://lafamiliacocinaboricua.com",
+    "sameAs": ["https://www.facebook.com/p/La-Familia-Cocina-Boricua-61577798824955/"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --black: #0d0d0d;
+      --dark: #1a1a1a;
+      --red: #e63232;
+      --red-dark: #c42020;
+      --cream: #f5f0e8;
+      --cream-dark: #ede5d4;
+      --text-dark: #1a1a1a;
+      --text-muted: #666;
+      --white: #ffffff;
+      --gold: #d4a843;
+      --section-pad: 90px 0;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Raleway', sans-serif; background: var(--cream); color: var(--text-dark); overflow-x: hidden; }
+    h1,h2,h3,h4 { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 999;
+      background: rgba(13,13,13,0.92); backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 40px; height: 68px;
+    }
+    .nav-logo { font-family: 'Oswald', sans-serif; font-size: 22px; font-weight: 700; color: var(--white); letter-spacing: 2px; }
+    .nav-logo span { color: var(--red); }
+    .nav-links { display: flex; gap: 36px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.85); font-size: 13px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; transition: color .25s; }
+    .nav-links a:hover { color: var(--red); }
+    .nav-right { display: flex; align-items: center; gap: 16px; }
+    .nav-btn { background: var(--red); color: #fff; border: none; padding: 9px 22px; font-family: 'Oswald', sans-serif; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; transition: background .25s; }
+    .nav-btn:hover { background: var(--red-dark); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 24px; height: 2px; background: #fff; }
+
+    /* ─── HERO ─── */
+    #hero {
+      position: relative; height: 100vh; min-height: 600px;
+      background: url('https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=1800&q=85') center/cover no-repeat;
+      display: flex; align-items: center;
+    }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.82) 45%, rgba(0,0,0,0.3)); }
+    .hero-content { position: relative; z-index: 2; padding: 0 60px; max-width: 740px; }
+    .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: var(--red); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 6px 16px; margin-bottom: 20px; }
+    .hero-tag::before { content:'★'; }
+    .hero-title { font-size: clamp(52px, 7vw, 88px); font-weight: 700; color: var(--white); line-height: 1.0; margin-bottom: 18px; letter-spacing: 1px; }
+    .hero-title span { color: var(--red); }
+    .hero-sub { color: rgba(255,255,255,0.78); font-size: 15px; line-height: 1.7; max-width: 420px; margin-bottom: 32px; font-weight: 400; }
+    .hero-stars { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; }
+    .hero-stars .stars { color: var(--gold); font-size: 16px; letter-spacing: 2px; }
+    .hero-stars span { color: rgba(255,255,255,0.65); font-size: 13px; }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-primary { background: var(--red); color: #fff; border: none; padding: 14px 34px; font-family: 'Oswald', sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: background .25s, transform .2s; }
+    .btn-primary:hover { background: var(--red-dark); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.5); padding: 14px 34px; font-family: 'Oswald', sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: all .25s; }
+    .btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+    /* food ticker */
+    .food-ticker { position: absolute; bottom: 0; left: 0; width: 100%; background: var(--dark); overflow: hidden; z-index: 3; }
+    .ticker-track { display: flex; gap: 0; animation: tickerScroll 28s linear infinite; white-space: nowrap; }
+    .ticker-item { display: inline-flex; align-items: center; gap: 12px; padding: 14px 30px; border-right: 1px solid rgba(255,255,255,0.08); }
+    .ticker-item img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+    .ticker-item span { color: rgba(255,255,255,0.85); font-size: 12px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; }
+    @keyframes tickerScroll { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+    /* hero float card */
+    .hero-float {
+      position: absolute; right: 60px; bottom: 120px; z-index: 4;
+      background: var(--white); padding: 18px 22px; min-width: 200px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      animation: floatUp 3s ease-in-out infinite alternate;
+    }
+    @keyframes floatUp { 0%{transform:translateY(0)} 100%{transform:translateY(-10px)} }
+    .hero-float .float-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+    .hero-float .float-title { font-size: 18px; font-weight: 700; font-family: 'Oswald', sans-serif; }
+    .hero-float .float-sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+    .hero-float .float-img { width: 100%; height: 100px; object-fit: cover; margin-bottom: 12px; }
+
+    /* ─── SECTION HEADER ─── */
+    .section-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--red); font-weight: 700; margin-bottom: 10px; display: block; }
+    .section-title { font-size: clamp(32px, 4vw, 52px); font-weight: 700; line-height: 1.1; }
+    .section-title.light { color: var(--white); }
+    .section-sub { color: var(--text-muted); font-size: 15px; line-height: 1.7; max-width: 460px; margin-top: 12px; }
+    .section-sub.center { margin: 12px auto 0; text-align: center; }
+
+    /* ─── FAVORITES / MENU ─── */
+    #menu { padding: var(--section-pad); background: var(--cream); }
+    .menu-header { text-align: center; margin-bottom: 40px; }
+    .menu-tabs { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 42px; }
+    .menu-tab { padding: 10px 26px; border: 1.5px solid #ddd; background: transparent; font-family: 'Oswald', sans-serif; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; transition: all .2s; color: var(--text-muted); border-radius: 30px; }
+    .menu-tab.active { background: var(--red); border-color: var(--red); color: #fff; }
+    .menu-tab:hover:not(.active) { border-color: var(--red); color: var(--red); }
+    .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .menu-card { background: #fff; overflow: hidden; transition: transform .3s, box-shadow .3s; cursor: pointer; }
+    .menu-card:hover { transform: translateY(-6px); box-shadow: 0 24px 60px rgba(0,0,0,0.12); }
+    .menu-card-img { width: 100%; height: 210px; object-fit: cover; }
+    .menu-card-body { padding: 18px 20px; }
+    .menu-card-body h3 { font-size: 18px; font-weight: 600; margin-bottom: 6px; }
+    .menu-card-body p { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
+    .menu-card-price { font-family: 'Oswald', sans-serif; font-size: 20px; font-weight: 700; color: var(--red); }
+    .menu-hidden { display: none; }
+
+    /* ─── TRADITION SPLIT ─── */
+    #tradition {
+      display: grid; grid-template-columns: 1fr 1fr; min-height: 520px;
+    }
+    .tradition-left {
+      background: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80') center/cover no-repeat;
+      position: relative; display: flex; align-items: flex-end; padding: 50px;
+    }
+    .tradition-left::before { content:''; position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.75) 40%,rgba(0,0,0,0.1)); }
+    .tradition-left-content { position: relative; z-index: 1; }
+    .tradition-left-content h2 { font-size: clamp(42px,5vw,70px); font-weight: 700; color: #fff; line-height: 1; margin-bottom: 16px; }
+    .tradition-left-content p { color: rgba(255,255,255,0.75); font-size: 13px; line-height: 1.8; max-width: 340px; text-transform: uppercase; letter-spacing: 1px; }
+    .tradition-right { background: var(--cream-dark); display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 60px 50px; text-align: center; }
+    .tradition-right .authentic-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px; display: block; }
+    .tradition-right img { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; border: 6px solid #fff; box-shadow: 0 12px 40px rgba(0,0,0,0.15); margin: 0 auto 24px; }
+    .tradition-right .dish-name { font-family: 'Pacifico', cursive; font-size: 38px; color: var(--dark); margin-bottom: 12px; text-transform: none; }
+    .tradition-right p { font-size: 12px; color: var(--text-muted); letter-spacing: 1px; text-transform: uppercase; line-height: 1.8; max-width: 260px; }
+    .tradition-right .btn-primary { margin-top: 24px; }
+
+    /* ─── ABOUT ─── */
+    #about { padding: var(--section-pad); background: var(--dark); }
+    .about-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .about-img-wrap { position: relative; }
+    .about-img-main { width: 100%; height: 440px; object-fit: cover; }
+    .about-badge { position: absolute; bottom: -20px; right: -20px; background: var(--red); color: #fff; padding: 22px; text-align: center; min-width: 120px; }
+    .about-badge .num { font-family: 'Oswald', sans-serif; font-size: 36px; font-weight: 700; display: block; }
+    .about-badge .lbl { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; opacity: .85; }
+    .about-text .section-label { display: block; }
+    .about-text .section-title { color: var(--white); }
+    .about-text p { color: rgba(255,255,255,0.65); font-size: 15px; line-height: 1.8; margin: 18px 0 28px; }
+    .about-features { display: flex; flex-direction: column; gap: 16px; }
+    .about-feat { display: flex; align-items: flex-start; gap: 14px; }
+    .about-feat-icon { width: 40px; height: 40px; background: var(--red); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .about-feat-text strong { display: block; color: #fff; font-size: 14px; margin-bottom: 2px; font-family: 'Oswald', sans-serif; letter-spacing: 1px; text-transform: uppercase; }
+    .about-feat-text span { color: rgba(255,255,255,0.5); font-size: 12px; }
+
+    /* ─── GALLERY ─── */
+    #gallery { padding: var(--section-pad); background: var(--cream); }
+    .gallery-header { text-align: center; margin-bottom: 40px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(4,1fr); grid-template-rows: auto auto; gap: 12px; max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+    .gallery-item { overflow: hidden; cursor: pointer; }
+    .gallery-item img { width: 100%; height: 220px; object-fit: cover; transition: transform .4s; }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-item.tall img { height: 452px; }
+    .gallery-item.wide { grid-column: span 2; }
+    .gallery-item.wide img { height: 220px; }
+
+    /* ─── REVIEWS ─── */
+    #reviews { padding: var(--section-pad); background: var(--cream-dark); }
+    .reviews-header { text-align: center; margin-bottom: 50px; }
+    .reviews-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+    .review-card { background: var(--white); padding: 30px; position: relative; transition: box-shadow .3s; }
+    .review-card:hover { box-shadow: 0 16px 50px rgba(0,0,0,0.1); }
+    .review-card .quote-mark { font-family: 'Oswald',sans-serif; font-size: 64px; color: var(--red); opacity: .15; position: absolute; top: 10px; right: 20px; line-height: 1; }
+    .review-text { font-size: 13px; color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; }
+    .reviewer { display: flex; align-items: center; gap: 12px; }
+    .reviewer-avatar { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: var(--red); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 16px; flex-shrink: 0; }
+    .reviewer-name { font-family: 'Oswald', sans-serif; font-size: 14px; font-weight: 600; letter-spacing: .5px; }
+    .reviewer-role { font-size: 11px; color: var(--text-muted); }
+    .review-stars { color: var(--gold); font-size: 12px; letter-spacing: 2px; margin-bottom: 10px; }
+
+    /* ─── LOCATION / INFO ─── */
+    #location { padding: var(--section-pad); background: var(--dark); }
+    .location-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    .location-info .section-title { color: var(--white); margin-bottom: 28px; }
+    .info-item { display: flex; gap: 16px; margin-bottom: 24px; }
+    .info-icon { width: 44px; height: 44px; background: var(--red); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .info-text strong { display: block; color: var(--white); font-family: 'Oswald', sans-serif; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+    .info-text span { color: rgba(255,255,255,0.55); font-size: 13px; line-height: 1.7; }
+    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; margin-top: 8px; }
+    .hours-row { display: flex; justify-content: space-between; font-size: 13px; }
+    .hours-row .day { color: rgba(255,255,255,0.6); }
+    .hours-row .time { color: var(--white); font-weight: 600; }
+    .map-wrap { width: 100%; height: 380px; overflow: hidden; }
+    .map-wrap iframe { width: 100%; height: 100%; border: none; filter: grayscale(20%); }
+
+    /* ─── BOOKING ─── */
+    #booking { padding: var(--section-pad); background: var(--cream); }
+    .booking-inner { max-width: 1100px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .booking-info .section-title { margin-bottom: 18px; }
+    .booking-info p { color: var(--text-muted); font-size: 15px; line-height: 1.8; }
+    .booking-discount { background: var(--red); color: #fff; padding: 20px 24px; margin-top: 28px; }
+    .booking-discount strong { font-family: 'Oswald',sans-serif; font-size: 18px; letter-spacing: 1px; display: block; margin-bottom: 6px; }
+    .booking-discount span { font-size: 13px; opacity: .85; }
+    .booking-form { display: flex; flex-direction: column; gap: 16px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-field { display: flex; flex-direction: column; gap: 6px; }
+    .form-field label { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); font-weight: 600; }
+    .form-field input, .form-field textarea, .form-field select {
+      border: 1.5px solid #ddd; background: #fff; padding: 12px 14px;
+      font-family: 'Raleway', sans-serif; font-size: 14px; outline: none;
+      transition: border-color .2s; color: var(--text-dark);
+    }
+    .form-field input:focus, .form-field textarea:focus, .form-field select:focus { border-color: var(--red); }
+    .form-field textarea { resize: vertical; min-height: 100px; }
+    .form-submit { background: var(--dark); color: #fff; border: none; padding: 15px; font-family: 'Oswald', sans-serif; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: background .25s; }
+    .form-submit:hover { background: var(--red); }
+
+    /* ─── FOOTER ─── */
+    footer { background: var(--black); padding: 60px 0 0; }
+    .footer-top { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 50px; margin-bottom: 50px; }
+    .footer-brand .nav-logo { font-size: 26px; margin-bottom: 16px; display: block; }
+    .footer-brand p { color: rgba(255,255,255,0.45); font-size: 13px; line-height: 1.8; margin-bottom: 20px; }
+    .footer-input-row { display: flex; }
+    .footer-input-row input { flex: 1; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 10px 14px; font-family: 'Raleway', sans-serif; font-size: 13px; outline: none; }
+    .footer-input-row button { background: var(--red); color: #fff; border: none; padding: 10px 18px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; }
+    .footer-col h4 { color: var(--white); font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 20px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { color: rgba(255,255,255,0.45); font-size: 13px; transition: color .2s; }
+    .footer-col ul li a:hover { color: var(--red); }
+    .footer-col address { color: rgba(255,255,255,0.45); font-size: 13px; font-style: normal; line-height: 1.8; }
+    .footer-col address strong { color: rgba(255,255,255,0.8); display: block; margin-top: 8px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding: 22px 40px; max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .footer-bottom p { color: rgba(255,255,255,0.3); font-size: 12px; }
+    .footer-socials { display: flex; gap: 12px; }
+    .footer-social { width: 34px; height: 34px; background: rgba(255,255,255,0.07); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.5); font-size: 13px; transition: background .2s, color .2s; text-decoration: none; }
+    .footer-social:hover { background: var(--red); color: #fff; }
+    /* Big text footer */
+    .footer-big-text { text-align: center; padding: 20px 0 30px; overflow: hidden; }
+    .footer-big-text span { font-family: 'Oswald', sans-serif; font-size: clamp(60px, 12vw, 160px); font-weight: 700; text-transform: uppercase; color: rgba(255,255,255,0.04); letter-spacing: 4px; white-space: nowrap; }
+
+    /* ─── CONTAINER ─── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      .menu-grid { grid-template-columns: repeat(2,1fr); }
+      .reviews-grid { grid-template-columns: repeat(2,1fr); }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); }
+      .gallery-item.tall img { height: 220px; }
+      .gallery-item.wide { grid-column: span 1; }
+      #tradition { grid-template-columns: 1fr; }
+      .tradition-left { min-height: 380px; }
+      .about-inner { grid-template-columns: 1fr; gap: 50px; }
+      .location-inner { grid-template-columns: 1fr; }
+      .booking-inner { grid-template-columns: 1fr; gap: 40px; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 36px; }
+    }
+    @media (max-width: 768px) {
+      :root { --section-pad: 60px 0; }
+      nav { padding: 0 24px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { padding: 0 24px; }
+      .hero-float { display: none; }
+      .menu-grid { grid-template-columns: 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); padding: 0 24px; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .container { padding: 0 24px; }
+      .about-inner { padding: 0 24px; }
+      .location-inner { padding: 0 24px; }
+      .booking-inner { padding: 0 24px; }
+      .footer-top { padding: 0 24px; }
+      .footer-bottom { padding: 22px 24px; }
+    }
+
+    /* Mobile nav */
+    .mobile-nav { display: none; position: fixed; top: 68px; left: 0; width: 100%; background: var(--dark); z-index: 998; padding: 20px 24px; flex-direction: column; gap: 20px; }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { color: rgba(255,255,255,0.85); font-family: 'Oswald', sans-serif; font-size: 18px; letter-spacing: 1.5px; text-transform: uppercase; }
+
+    /* Scroll reveal */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* Success message */
+    .form-success { display: none; background: #2ecc71; color: #fff; padding: 14px 20px; font-size: 14px; text-align: center; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <div class="nav-logo">LA FAMILIA <span>BORICUA</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-btn" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book Table</button>
+    <div class="hamburger" onclick="toggleMobileNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#hero" onclick="toggleMobileNav()">Home</a>
+  <a href="#menu" onclick="toggleMobileNav()">Menu</a>
+  <a href="#about" onclick="toggleMobileNav()">About</a>
+  <a href="#reviews" onclick="toggleMobileNav()">Reviews</a>
+  <a href="#location" onclick="toggleMobileNav()">Location</a>
+  <a href="#booking" onclick="toggleMobileNav()">Book Table</a>
+</div>
+
+<!-- HERO -->
+<header id="hero" role="banner">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Puerto Rican Food Made With Love</div>
+    <h1 class="hero-title">SAVOR EVERY<br/><span>BORICUA</span> BITE</h1>
+    <p class="hero-sub">Authentic Puerto Rican flavors crafted with fresh ingredients, generous portions, and the warmth of family tradition — right here in Bloomsburg, PA.</p>
+    <div class="hero-stars">
+      <span class="stars">★★★★★</span>
+      <span>4.8 · Highly Rated on Google</span>
+    </div>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">View Menu →</button>
+      <button class="btn-outline" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book a Table</button>
+    </div>
+  </div>
+
+  <!-- Floating card -->
+  <div class="hero-float">
+    <div class="float-label">Today's Special</div>
+    <h3 class="float-title">Tres Leches Cake</h3>
+    <p class="float-sub">Dessert · Only $5</p>
+  </div>
+
+  <!-- Food ticker -->
+  <div class="food-ticker">
+    <div class="ticker-track" id="tickerTrack">
+      <div class="ticker-item"><span>🥟</span><span>Empanadas</span></div>
+      <div class="ticker-item"><span>🍚</span><span>Rice &amp; Beans</span></div>
+      <div class="ticker-item"><span>🍌</span><span>Tostones</span></div>
+      <div class="ticker-item"><span>🌮</span><span>Walking Tacos</span></div>
+      <div class="ticker-item"><span>🍗</span><span>Chicken Basket</span></div>
+      <div class="ticker-item"><span>🍰</span><span>Tres Leches</span></div>
+      <div class="ticker-item"><span>🥭</span><span>Natural Juices</span></div>
+      <div class="ticker-item"><span>🍖</span><span>Pork</span></div>
+      <!-- duplicate for seamless loop -->
+      <div class="ticker-item"><span>🥟</span><span>Empanadas</span></div>
+      <div class="ticker-item"><span>🍚</span><span>Rice &amp; Beans</span></div>
+      <div class="ticker-item"><span>🍌</span><span>Tostones</span></div>
+      <div class="ticker-item"><span>🌮</span><span>Walking Tacos</span></div>
+      <div class="ticker-item"><span>🍗</span><span>Chicken Basket</span></div>
+      <div class="ticker-item"><span>🍰</span><span>Tres Leches</span></div>
+      <div class="ticker-item"><span>🥭</span><span>Natural Juices</span></div>
+      <div class="ticker-item"><span>🍖</span><span>Pork</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- MENU SECTION -->
+<section id="menu" aria-labelledby="menu-heading">
+  <div class="container" style="padding-top:90px;padding-bottom:90px;">
+    <div class="menu-header reveal">
+      <span class="section-label">Our Menu</span>
+      <h2 id="menu-heading" class="section-title">CUSTOMER FAVORITES</h2>
+      <p class="section-sub center">Discover our most-loved dishes, crafted with passion and served with pride — authentic Puerto Rican flavors in every bite.</p>
+    </div>
+    <div class="menu-tabs reveal">
+      <button class="menu-tab active" onclick="filterMenu('all',this)">All</button>
+      <button class="menu-tab" onclick="filterMenu('starters',this)">Starters</button>
+      <button class="menu-tab" onclick="filterMenu('mains',this)">Main Course</button>
+      <button class="menu-tab" onclick="filterMenu('sides',this)">Sides</button>
+      <button class="menu-tab" onclick="filterMenu('desserts',this)">Desserts</button>
+      <button class="menu-tab" onclick="filterMenu('drinks',this)">Drinks</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+
+      <!-- STARTERS -->
+      <article class="menu-card reveal" data-cat="starters">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=600&q=80" alt="Chicken and Cheese Empanadas at La Familia Cocina Boricua Bloomsburg PA" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Empanadas</h3>
+          <p>Hand-crafted golden pastries filled with your choice of Chicken &amp; Cheese, Beef &amp; Cheese, or Cheese only. Crispy outside, flavor-packed inside.</p>
+          
+            <div class="menu-card-price">$5</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="starters">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=600&q=80" alt="Walking Tacos with Doritos at La Familia Cocina Boricua" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Walking Tacos</h3>
+          <p>Classic walking tacos loaded with Doritos Nacho Cheese, Cool Ranch, or Flaming Hot. Add rice and beans for the loaded version!</p>
+          
+            <div class="menu-card-price">$6</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="starters">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80" alt="Loaded Walking Tacos with Rice and Beans" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Loaded Walking Tacos</h3>
+          <p>Our premium walking tacos elevated with a generous serving of authentic Puerto Rican rice and beans. A full meal in a bag!</p>
+          
+            <div class="menu-card-price">$12</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- MAINS -->
+      <article class="menu-card reveal" data-cat="mains">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&q=80" alt="Lunch Special Puerto Rican Rice and Beans with Chicken" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Lunch Special</h3>
+          <p>Choice of Puerto Rican Yellow Rice or White Rice, your choice of weekly rotating meat, salad (potato, macaroni, or green), and side of beans.</p>
+          
+            <div class="menu-card-price">$12</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="mains">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Dinner Special Puerto Rican authentic plate Bloomsburg PA" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Dinner Special</h3>
+          <p>Heartier evening plate — rice, weekly meat selection, salad, and beans. The full Boricua dining experience at an honest price.</p>
+          
+            <div class="menu-card-price">$14</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="mains">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80" alt="Chicken Tenders Basket with Fries or Plantains" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Chicken Basket</h3>
+          <p>Golden crispy chicken tenders served in a basket with your choice of classic fries or fried sweet plantains. A crowd-pleaser every time.</p>
+          
+            <div class="menu-card-price">$12</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SIDES -->
+      <article class="menu-card reveal" data-cat="sides">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=600&q=80" alt="Tostones Fried Plantains Puerto Rican side dish" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Tostones (Fried Plantains)</h3>
+          <p>Double-fried green plantains smashed to perfection — crispy on the outside, tender inside. An authentic Puerto Rican staple.</p>
+          
+            <div class="menu-card-price">$4</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="sides">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1596649299486-4cdea56fd59d?w=600&q=80" alt="Maduros Sweet Plantains caramelized Puerto Rican food" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Maduros (Sweet Plantains)</h3>
+          <p>Caramelized ripe plantains fried golden — naturally sweet with a melt-in-your-mouth texture. The perfect complement to any plate.</p>
+          
+            <div class="menu-card-price">$4</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="sides">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=600&q=80" alt="Puerto Rican Rice and Beans side dish" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Rice &amp; Beans</h3>
+          <p>Authentic Puerto Rican style yellow rice paired with perfectly seasoned beans. The soul of every Boricua meal.</p>
+          
+            <div class="menu-card-price">$6</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DESSERTS -->
+      <article class="menu-card reveal" data-cat="desserts">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Tres Leches Cake dessert Puerto Rican" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Tres Leches</h3>
+          <p>Classic three-milk soaked sponge cake, airy and indulgent. Our most beloved dessert — sweet, creamy, and utterly irresistible.</p>
+          
+            <div class="menu-card-price">$5</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="desserts">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&q=80" alt="Apple Pie Empanada dessert pastry" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Apple Pie Empanada</h3>
+          <p>A warm golden pastry shell filled with spiced apple pie filling. Our signature dessert empanada — celebrated by guests for its unique taste.</p>
+          
+            <div class="menu-card-price">$5</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="desserts">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80" alt="Pineapple Upside Down Cake and Pastelillo de Guayaba desserts" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Pineapple Upside Down Cake</h3>
+          <p>Moist, caramelized pineapple cake flipped to reveal its golden crown. Also available: Pastelillo de Guayaba and Quesito.</p>
+          
+            <div class="menu-card-price">$5</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DRINKS -->
+      <article class="menu-card reveal" data-cat="drinks">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1568909344668-6f14a07b56a0?w=600&q=80" alt="Natural Fruit Juices Parcha Mango Tamarindo Puerto Rican drinks" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Natural Juices</h3>
+          <p>Freshly made Caribbean juices — Parcha (passion fruit), Mango, Tamarindo, Guanabana, and Fruit Punch. Varieties rotate weekly!</p>
+          
+            <div class="menu-card-price">Ask us</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="drinks">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?w=600&q=80" alt="Malta and beverages at La Familia Cocina Boricua" loading="lazy"/>
+        <div class="menu-card-body">
+          <h3>Beverages</h3>
+          <p>Water, Pepsi, Diet Pepsi, Mountain Dew, Dr. Pepper, Starry, Gatorade, Pure Leaf, Malta, Arizona, Gingerale, and Juice.</p>
+          
+            <div class="menu-card-price">Varies</span>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /menu-grid -->
+  </div>
+</section>
+
+<!-- TRADITION SPLIT -->
+<section id="tradition" aria-label="Our culinary tradition">
+  <div class="tradition-left">
+    <div class="tradition-left-content">
+      <h2>BORICUA<br/>TRADITION</h2>
+      <p>You don't always see the craft inside —<br/>but you taste the tradition in every bite.</p>
+    </div>
+  </div>
+  <div class="tradition-right">
+    <span class="authentic-label">( Authentic Puerto Rican )</span>
+    <img src="https://uploads.onecompiler.io/44pwz5766/44qzzf8b8/Screenshot%202026-06-01%20170000.png" alt="Authentic Puerto Rican dish at La Familia Cocina Boricua"/>
+    <div class="dish-name">Boricua</div>
+    <p>EVERY DISH CARRIES THE SOUL OF PUERTO RICO — MADE WITH LOVE, SERVED WITH FAMILY PRIDE.</p>
+    <button class="btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Explore Menu →</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-heading">
+  <div class="about-inner">
+    <div class="about-img-wrap reveal">
+      <img class="about-img-main" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Interior of La Familia Cocina Boricua restaurant Bloomsburg Pennsylvania" loading="lazy"/>
+      <div class="about-badge">
+        <span class="num">10%</span>
+        <span class="lbl">Military &amp; First Responder Discount</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span class="section-label">Our Story</span>
+      <h2 id="about-heading" class="section-title">PUERTO RICAN FOOD MADE WITH LOVE</h2>
+      <p>La Familia Cocina Boricua is a beloved Puerto Rican restaurant in the heart of Bloomsburg, PA. We serve authentic, home-style dishes bursting with vibrant flavors — from hand-crafted empanadas to creamy tres leches — in a warm, welcoming atmosphere that feels like family. We proudly honor our military members and first responders with a 10% discount.</p>
+      <div class="about-features">
+        <div class="about-feat">
+          <div class="about-feat-icon">📍</div>
+          <div class="about-feat-text">
+            <strong>55 E Main St, Bloomsburg PA 17815</strong>
+            <span>Conveniently located in downtown Bloomsburg</span>
+          </div>
+        </div>
+        <div class="about-feat">
+          <div class="about-feat-icon">🕐</div>
+          <div class="about-feat-text">
+            <strong>Open Daily · 10:00 AM – 10:00 PM</strong>
+            <span>Available Thursday through Sunday &amp; beyond</span>
+          </div>
+        </div>
+        <div class="about-feat">
+          <div class="about-feat-icon">📞</div>
+          <div class="about-feat-text">
+            <strong>(570) 520-7196</strong>
+            <span>Call us or follow us on Facebook for weekly specials</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" aria-labelledby="gallery-heading">
+  <div class="gallery-header container reveal">
+    <span class="section-label">Gallery</span>
+    <h2 id="gallery-heading" class="section-title">FEAST WITH YOUR EYES</h2>
+    <p class="section-sub center">A peek into the vibrant, flavor-filled world of La Familia Cocina Boricua.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item tall reveal">
+      <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=600&q=80" alt="Empanadas golden pastries Puerto Rican food Bloomsburg PA" loading="lazy"/>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=600&q=80" alt="Tostones fried plantains authentic Puerto Rican" loading="lazy"/>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Tres Leches Cake authentic Puerto Rican dessert" loading="lazy"/>
+    </div>
+    <div class="gallery-item tall reveal">
+      <img src="https://images.unsplash.com/photo-1568909344668-6f14a07b56a0?w=600&q=80" alt="Natural tropical juices passion fruit mango" loading="lazy"/>
+    </div>
+    <div class="gallery-item wide reveal">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=900&q=80" alt="Authentic Puerto Rican rice beans and chicken dinner plate" loading="lazy"/>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1596649299486-4cdea56fd59d?w=600&q=80" alt="Maduros sweet plantains caramelized golden" loading="lazy"/>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80" alt="Chicken tenders basket Puerto Rican restaurant" loading="lazy"/>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" aria-labelledby="reviews-heading">
+  <div class="container" style="padding-top:90px;padding-bottom:90px;">
+    <div class="reviews-header reveal">
+      <span class="section-label">Testimonials</span>
+      <h2 id="reviews-heading" class="section-title">WHAT OUR CUSTOMERS <span style="color:var(--red)">SAY</span></h2>
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Fresh, flavorful, and beautifully presented. Every dish is made with care and precision. The food quality is outstanding — you can really taste the difference. Definitely one of the best spots I've visited!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#e63232;">J</div>
+          <div>
+            <div class="reviewer-name">Jessica M.</div>
+            <div class="reviewer-role">Bloomsburg Local · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">First time trying and we absolutely loved it! Had the chicken and pork plates — sorry no pictures because we cleared every plate. This is authentic Puerto Rican food done right. Will be back!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#d4a843;">R</div>
+          <div>
+            <div class="reviewer-name">Robert A.</div>
+            <div class="reviewer-role">Happy Customer · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">My husband and I love coming here. Tonight we had the toston sandwich and it was DELICIOUS. If you're looking for authentic Puerto Rican food — look no further. Incredible service too!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#2ecc71;">M</div>
+          <div>
+            <div class="reviewer-name">Maria L.</div>
+            <div class="reviewer-role">Regular Guest · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">The passion fruit juice and apple empanadas are absolutely out of this world. Unique taste and incredible quality. Staff goes above and beyond. This place is a gem in Bloomsburg!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#9b59b6;">T</div>
+          <div>
+            <div class="reviewer-name">Tanisha D.</div>
+            <div class="reviewer-role">Food Enthusiast · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Portion sizes are incredibly generous — we always end up with leftovers. Warm, attentive service that truly makes you feel like part of the family. Honest pricing for outstanding food.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#e67e22;">C</div>
+          <div>
+            <div class="reviewer-name">Carlos P.</div>
+            <div class="reviewer-role">Verified Diner · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">A cultural gem where every bite tells a story of tradition and love. The tres leches is the best I've had outside Puerto Rico. We never leave without planning our next visit. Outstanding!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#1abc9c;">A</div>
+          <div>
+            <div class="reviewer-name">Amanda K.</div>
+            <div class="reviewer-role">Loyal Patron · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION & INFO -->
+<section id="location" aria-labelledby="location-heading">
+  <div class="location-inner">
+    <div class="location-info reveal">
+      <span class="section-label">Find Us</span>
+      <h2 id="location-heading" class="section-title">VISIT US IN BLOOMSBURG</h2>
+
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div class="info-text">
+          <strong>Address</strong>
+          <span>55 E Main St<br/>Bloomsburg, PA 17815</span>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">📞</div>
+        <div class="info-text">
+          <strong>Phone</strong>
+          <span><a href="tel:+15705207196" style="color:inherit;">(570) 520-7196</a></span>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">🕐</div>
+        <div class="info-text">
+          <strong>Opening Hours</strong>
+          <div class="hours-grid">
+            <div class="hours-row"><span class="day">Monday</span><span class="time">10 AM – 10 PM</span></div>
+            <div class="hours-row"><span class="day">Tuesday</span><span class="time">10 AM – 10 PM</span></div>
+            <div class="hours-row"><span class="day">Wednesday</span><span class="time">10 AM – 10 PM</span></div>
+            <div class="hours-row"><span class="day">Thursday</span><span class="time">10 AM – 10 PM</span></div>
+            <div class="hours-row"><span class="day">Friday</span><span class="time">10 AM – 10 PM</span></div>
+            <div class="hours-row"><span class="day">Saturday</span><span class="time">10 AM – 10 PM</span></div>
+            <div class="hours-row"><span class="day">Sunday</span><span class="time">10 AM – 10 PM</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:28px;">
+        <a href="https://maps.app.goo.gl/3m6fRvRmbeZF2VST6" target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex;">Get Directions →</a>
+      </div>
+    </div>
+
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3010.123!2d-76.4555292!3d41.0038894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c587a54f37f41d%3A0x436438f9a93f86e3!2sLa%20Familia%20Cocina%20Boricua!5e0!3m2!1sen!2sus!4v1234567890"
+        allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="La Familia Cocina Boricua location map - 55 E Main St Bloomsburg PA">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" aria-labelledby="booking-heading">
+  <div class="booking-inner">
+    <div class="booking-info reveal">
+      <span class="section-label">Reservations</span>
+      <h2 id="booking-heading" class="section-title">BOOK YOUR TABLE</h2>
+      <p>Reserve your spot at La Familia Cocina Boricua and enjoy authentic Puerto Rican hospitality. We welcome walk-ins too — but booking ahead ensures your seat at the family table!</p>
+      <div class="booking-discount">
+        <strong>🎖️ 10% Military &amp; First Responder Discount</strong>
+        <span>We proudly honor the sacrifices of our military members and first responders. Please mention at the time of booking or arrival.</span>
+      </div>
+      <div style="margin-top:24px;">
+        <p style="color:rgba(255,255,255,0.5);font-size:13px;"><strong style="color:#fff;">📞 Call us:</strong> <a href="tel:+15705207196" style="color:var(--red);">(570) 520-7196</a></p>
+        <p style="margin-top:8px;color:rgba(255,255,255,0.5);font-size:13px;"><strong style="color:#fff;">📘 Follow us:</strong> <a href="https://www.facebook.com/p/La-Familia-Cocina-Boricua-61577798824955/" target="_blank" rel="noopener" style="color:var(--red);">Facebook for Weekly Specials</a></p>
+      </div>
+    </div>
+
+    <form class="booking-form reveal" onsubmit="handleBooking(event)" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="fname">Full Name</label>
+          <input type="text" id="fname" name="name" placeholder="Your full name" required/>
+        </div>
+        <div class="form-field">
+          <label for="femail">Email Address</label>
+          <input type="email" id="femail" name="email" placeholder="your@email.com" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="fphone">Phone Number</label>
+          <input type="tel" id="fphone" name="phone" placeholder="(570) 000-0000"/>
+        </div>
+        <div class="form-field">
+          <label for="fguests">Number of Guests</label>
+          <select id="fguests" name="guests">
+            <option value="">Select guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3–4 Guests</option>
+            <option>5–6 Guests</option>
+            <option>7+ Guests</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="fdate">Preferred Date &amp; Time</label>
+        <input type="datetime-local" id="fdate" name="datetime"/>
+      </div>
+      <div class="form-field">
+        <label for="fmsg">Special Requests / Message</label>
+        <textarea id="fmsg" name="message" placeholder="Any dietary requirements, special occasions, or requests..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">🍽️ Reserve My Table</button>
+      <div class="form-success" id="formSuccess">¡Gracias! Your reservation request has been received. We'll confirm via phone or email shortly.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="nav-logo" style="font-size:22px;">LA FAMILIA <span style="color:var(--red)">BORICUA</span></span>
+      <p>Authentic Puerto Rican food made with love in Bloomsburg, PA. Every dish tells a story of tradition, family, and heart.</p>
+      <div class="footer-input-row">
+        <input type="email" placeholder="Enter your email for weekly specials" aria-label="Email for newsletter"/>
+        <button type="button">Subscribe</button>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#booking">Book Table</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Opening Hours</h4>
+      <address>
+        Monday – Sunday<br/>
+        <strong>10:00 AM – 10:00 PM</strong>
+        <br/><br/>
+        Exciting specials every week!<br/>
+        Follow us on Facebook<br/>
+        for updates.
+      </address>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <address>
+        55 E Main St<br/>
+        Bloomsburg, PA 17815<br/>
+        <strong><a href="tel:+15705207196" style="color:rgba(255,255,255,0.8);">(570) 520-7196</a></strong>
+        <br/><br/>
+        Sponsored by Name Brand Liquidations<br/>
+        <span style="font-size:11px;color:rgba(255,255,255,0.3);">Berwick, Briar Creek &amp; Laflin, PA</span>
+      </address>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 La Familia Cocina Boricua. All rights reserved. | Best Puerto Rican Restaurant in Bloomsburg, PA</p>
+    <div class="footer-socials">
+      <a class="footer-social" href="https://www.facebook.com/p/La-Familia-Cocina-Boricua-61577798824955/" target="_blank" rel="noopener" aria-label="Follow La Familia Cocina Boricua on Facebook">f</a>
+      <a class="footer-social" href="https://maps.app.goo.gl/3m6fRvRmbeZF2VST6" target="_blank" rel="noopener" aria-label="Find us on Google Maps">📍</a>
+    </div>
+  </div>
+
+  <div class="footer-big-text">
+    <span>LA FAMILIA BORICUA</span>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+
+  // Menu filter
+  function filterMenu(cat, btn) {
+    document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.menu-card').forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // Booking form
+  function handleBooking(e) {
+    e.preventDefault();
+    const success = document.getElementById('formSuccess');
+    success.style.display = 'block';
+    e.target.reset();
+    setTimeout(() => success.style.display = 'none', 6000);
+  }
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Nav scroll style
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('nav');
+    nav.style.background = window.scrollY > 50 ? 'rgba(13,13,13,0.98)' : 'rgba(13,13,13,0.92)';
+  });
+
+  // Smooth anchor scroll with offset for fixed nav
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const top = target.getBoundingClientRect().top + window.scrollY - 68;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
